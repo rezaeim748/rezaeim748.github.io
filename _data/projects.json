@@ -98,55 +98,5 @@
     "context": "Current research — ScaDS.AI Living Lab",
     "url": null,
     "featured": true
-  },
-  {
-    "id": "unet",
-    "title": "Medical Image Segmentation (U-Net)",
-    "summary": "Ultrasound image preprocessing and PyTorch U-Net segmentation pipeline achieving a 91.68% mean validation Dice score.",
-    "category": "Computer vision",
-    "tags": ["PyTorch", "U-Net", "Segmentation"],
-    "context": "Jan. 2026",
-    "url": "https://github.com/rezaeim748/image-segmentation-unet",
-    "featured": true
-  },
-  {
-    "id": "distilbert-ner",
-    "title": "DistilBERT Named Entity Recognition",
-    "summary": "Token-classification head on frozen DistilBERT for CoNLL-2003 NER with subword label alignment and PyTorch / Hugging Face workflows.",
-    "category": "Natural language processing",
-    "tags": ["PyTorch", "Transformers", "NER"],
-    "context": "Sep. 2026",
-    "url": "https://github.com/rezaeim748/DistilBERT-for-NER",
-    "featured": false
-  },
-  {
-    "id": "gnn-research",
-    "title": "GNN Weight Matrix Comparison",
-    "summary": "Systematic comparison of GCN, GAT, and LightGCN with and without learnable weights on node classification and link prediction.",
-    "category": "Graph machine learning",
-    "tags": ["PyTorch Geometric", "GraphGym", "GNNs"],
-    "context": "May 2025",
-    "url": "https://github.com/rezaeim748/GNN-Weight-Matrix-Effect",
-    "featured": false
-  },
-  {
-    "id": "petclinic",
-    "title": "Spring PetClinic — Development & Quality Analysis",
-    "summary": "Contributed Spring Boot contract-management MVC features and evaluated maintainability and dependencies with SonarQube and jQAssistant.",
-    "category": "Software engineering",
-    "tags": ["Java", "Spring Boot", "SonarQube"],
-    "context": "May 2026",
-    "url": "https://github.com/rezaeim748/Spring-PetClinic/tree/main/source/spring-petclinic-mod",
-    "featured": false
-  },
-  {
-    "id": "visualization",
-    "title": "Interactive Multivariate & Network Visualization",
-    "summary": "Coordinated D3.js views linking parallel coordinates, scatterplot matrices, and network graphs for interactive data exploration.",
-    "category": "Interactive visualization",
-    "tags": ["JavaScript", "D3.js", "Visualization"],
-    "context": "Jul. 2026",
-    "url": "https://github.com/rezaeim748/Interactive-Information-Visualization-course/tree/main/Exercise/Assignment_3",
-    "featured": false
   }
 ]
