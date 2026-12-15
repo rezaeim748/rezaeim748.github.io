@@ -1,0 +1,28 @@
+/* Local additions to AcademicPages; responsive and theme-aware. */
+.portfolio-intro { font-size:1.04em; line-height:1.75; margin-bottom:2rem; }
+.focus-grid,.project-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.15rem; margin:1.4rem 0 2rem; }
+.focus-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.focus-grid section,.project-card { border:1px solid var(--global-border-color,#d7dde4); border-radius:10px; padding:1.15rem; min-width:0; }
+.focus-grid h3 { margin-top:0; font-size:1em; }
+.focus-grid p { font-size:.86em; margin-bottom:0; }
+.project-card { display:flex; flex-direction:column; }
+.project-card h3 { margin:0 0 .7rem; font-size:1.1em; line-height:1.4; }
+.project-card h3 a { text-decoration:none; }
+.project-card p { font-size:.85em; line-height:1.65; }
+.project-category,.project-context { font-size:.75em !important; color:var(--global-text-color-light,#596779); letter-spacing:.03em; }
+.project-tags { padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:.4rem; margin:0 0 1rem; }
+.project-tags li { font-size:.66em; border:1px solid var(--global-border-color,#d7dde4); border-radius:20px; padding:.2rem .55rem; margin:0; }
+.project-read-more { margin-top:auto; font-size:.8em; }
+.project-source { margin-top:.5rem; font-size:.75em; }
+a:focus-visible,button:focus-visible { outline:3px solid #4285b4; outline-offset:4px; }
+@media (max-width:760px) { .focus-grid { grid-template-columns:1fr; } }
+@media (max-width:540px) { .project-grid { grid-template-columns:1fr; } .portfolio-intro .btn { display:block; margin-bottom:.65rem; } }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+
+/* Keep the footer below content at every viewport size. */
+.page__footer { position:relative; bottom:auto; float:none; clear:both; color:var(--global-text-color); }
+body { padding-bottom:0; margin-bottom:0 !important; }
+:root { --global-link-color:#216d87; --global-text-color-light:#596775; }
+html[data-theme="dark"] { --global-link-color:#79c5dc; --global-text-color-light:#bbc8d0; }
+.btn--inverse { color:var(--global-text-color) !important; }
+.project-category,.project-context { color:var(--global-text-color-light); }

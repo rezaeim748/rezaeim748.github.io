@@ -1,14 +1,9 @@
 ---
-layout: archive
-title: "Portfolio"
+layout: single
+title: "Projects"
 permalink: /portfolio/
 author_profile: true
+description: "Selected research, machine-learning, software-engineering and visualization projects."
 ---
-
-{% include base_path %}
-
-
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
-
+<p>Selected work across research, machine learning, software, and interactive visualization. Each project explains its context and scope; public code links lead to the relevant repository or subproject.</p>
+{% include project-grid.html %}

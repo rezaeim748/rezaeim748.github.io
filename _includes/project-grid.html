@@ -1,0 +1,12 @@
+<div class="project-grid">
+{% for project in site.data.projects %}
+<article class="project-card">
+  <p class="project-category">{{ project.category }}</p>
+  <h3><a href="{{ '/portfolio/' | append: project.id | append: '/' | relative_url }}">{{ project.title }}</a></h3>
+  <p>{{ project.summary }}</p>
+  <ul class="project-tags" aria-label="Technologies">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+  <a class="project-read-more" href="{{ '/portfolio/' | append: project.id | append: '/' | relative_url }}">Read project <span class="sr-only">{{ project.title }}</span> &rarr;</a>
+  {% if project.url %}<a class="project-source" href="{{ project.url }}">GitHub <span class="sr-only">source for {{ project.title }}</span></a>{% endif %}
+</article>
+{% endfor %}
+</div>
