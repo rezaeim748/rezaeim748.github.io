@@ -20,3 +20,8 @@ Build: `bundle install`, then `bundle exec jekyll build --strict_front_matter`. 
 Production Jekyll build passed with strict front matter. Generated-site audit checked 494 local/same-domain asset and page links with no missing targets or sample identities. Browser checks passed for all11primary/project routes, keyboard theme switching, loaded images, CVdownload, desktop1440px and mobile390px; no page JavaScript errors. Light/dark and mobile screenshots reviewed. Evidence is kept outside the published repository in tmp/website-review/.
 
 The user-supplied portrait is stored unchanged at images/profile.jpg and selected in _config.yml. Publishing authorized on 2026-12-15.
+
+
+## Readability update (2026-12-15)
+
+Distinct heading/subheading/body typography, colored section labels, shorter homepage with three featured cards and a link to all six, and a section navigation bar. Body emphasis removed. About now includes the user portrait directly in its introduction rather than relying on the theme sidebar; image loading verified at desktop/mobile sizes. Strict Jekyll build,490local/same-domain links and browser checks passed.

@@ -11,7 +11,8 @@
     ],
     "context": "Current research - ScaDS.AI Living Lab",
     "body": "## Research focus\n\nI am investigating camera-based indoor localization and mapping under the supervision of Dr. Siavash Ghiasvand. The work includes evaluating visual odometry and SLAM approaches, including ORB-SLAM3, and comparing trajectory accuracy, drift, coverage, and runtime.\n\n## Approach\n\nThe project uses recorded benchmark sequences and controlled simulated scenes to examine tracking reliability. Experiments explore scene texture, camera motion, and loop closure, with attention to the limits of each comparison.\n\n## Scope\n\nThe work builds on existing SLAM implementations. I do not claim authorship of those algorithms. Current results concern recorded and simulated inputs, not a deployed drone system. Private project files and unpublished benchmark artifacts are not included on this website.\n",
-    "url": null
+    "url": null,
+    "featured": true
   },
   {
     "id": "gnn-research",
@@ -25,7 +26,8 @@
     ],
     "context": "May. 2025",
     "body": "## Overview\n\nThe work formed part of my bachelor research at Amirkabir University of Technology. I compared architectures with and without learnable weights and built training and evaluation pipelines. The comparison considers predictive performance alongside model complexity; results depend on the dataset and task.",
-    "url": "https://github.com/rezaeim748/GNN-Weight-Matrix-Effect"
+    "url": "https://github.com/rezaeim748/GNN-Weight-Matrix-Effect",
+    "featured": false
   },
   {
     "id": "distilbert-ner",
@@ -39,7 +41,8 @@
     ],
     "context": "Sep. 2026",
     "body": "## Overview\n\nCoNLL-2003 provides labels at word level, while DistilBERT tokenizes into subwords. I implemented label alignment and training/evaluation workflows. The pretrained backbone remains frozen while a token-classification head is trained. Token accuracy is not the same as entity-level F1; metric scope matters when interpreting results.",
-    "url": "https://github.com/rezaeim748/DistilBERT-for-NER"
+    "url": "https://github.com/rezaeim748/DistilBERT-for-NER",
+    "featured": false
   },
   {
     "id": "unet",
@@ -53,7 +56,8 @@
     ],
     "context": "Jan. 2026",
     "body": "## Overview\n\nThis project uses ultrasound images to explore preprocessing, segmentation training, and evaluation. The documented result is a 91.68% mean validation Dice score. It is a validation result, not a claim of clinical performance or clinical deployment.",
-    "url": "https://github.com/rezaeim748/image-segmentation-unet"
+    "url": "https://github.com/rezaeim748/image-segmentation-unet",
+    "featured": true
   },
   {
     "id": "petclinic",
@@ -67,7 +71,8 @@
     ],
     "context": "May. 2026",
     "body": "## Overview\n\nThis was a team project extending the existing Spring PetClinic application. My contributions concern contract-management features and database-backed MVC components. I also worked with SonarQube and jQAssistant to examine code quality and architectural dependencies. I did not create the upstream PetClinic framework.",
-    "url": "https://github.com/rezaeim748/Spring-PetClinic/tree/main/source/spring-petclinic-mod"
+    "url": "https://github.com/rezaeim748/Spring-PetClinic/tree/main/source/spring-petclinic-mod",
+    "featured": true
   },
   {
     "id": "visualization",
@@ -81,6 +86,7 @@
     ],
     "context": "Jul. 2026",
     "body": "## Overview\n\nThe interface coordinates parallel coordinates, scatterplot matrices, and network views so that multidimensional data can be explored from different perspectives. The work focuses on interaction and communicating information, rather than a static chart.",
-    "url": "https://github.com/rezaeim748/Interactive-Information-Visualization-course/tree/main/Exercise/Assignment_3"
+    "url": "https://github.com/rezaeim748/Interactive-Information-Visualization-course/tree/main/Exercise/Assignment_3",
+    "featured": false
   }
 ]

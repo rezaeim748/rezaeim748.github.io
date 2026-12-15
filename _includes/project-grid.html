@@ -1,5 +1,7 @@
 <div class="project-grid">
-{% for project in site.data.projects %}
+{% assign projects = site.data.projects %}
+{% if include.featured %}{% assign projects = projects | where: "featured", true %}{% endif %}
+{% for project in projects %}
 <article class="project-card">
   <p class="project-category">{{ project.category }}</p>
   <h3><a href="{{ '/portfolio/' | append: project.id | append: '/' | relative_url }}">{{ project.title }}</a></h3>
