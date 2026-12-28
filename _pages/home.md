@@ -9,14 +9,14 @@ description: "M.Sc. Computer Science student at TU Dresden — Machine Learning,
 
 <section class="landing-split">
   <div class="landing-split__photo">
-    <img class="landing-avatar" src="{{ '/images/profile.jpg' | relative_url }}" alt="Mohammadreza Rezaei" width="320" height="320" fetchpriority="high">
+    <img class="landing-avatar" src="{{ '/images/profile.jpg' | relative_url }}" alt="Mohammadreza Rezaei" width="315" height="315" fetchpriority="high">
   </div>
   <div class="landing-split__copy">
     <h1>Hi, I'm Mohammadreza!</h1>
-    <p class="landing-subtitle">M.Sc. Computer Science Student at TU Dresden, ML &amp; Robotics Researcher</p>
+    <p class="landing-subtitle">Computer Science master&#39;s student at TU Dresden<br>Research Intern at the ScaDS.AI Living Lab</p>
     <div class="landing-actions">
-      <a class="btn btn--cyan" href="{{ '/portfolio/' | relative_url }}">View My Projects</a>
-      <a class="btn btn--amber" href="{{ '/about/' | relative_url }}">More About Me</a>
+      <a class="btn btn--cyan" href="{{ '/portfolio/' | relative_url }}">View projects</a>
+      <a class="btn btn--amber" href="{{ '/about/' | relative_url }}">About me</a>
     </div>
     <div class="landing-social">
       <a href="https://github.com/rezaeim748" aria-label="GitHub" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>

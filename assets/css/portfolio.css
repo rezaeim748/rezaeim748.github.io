@@ -1,4 +1,4 @@
-/* Sleek dark-first portfolio theme inspired by kiarashmo.github.io */
+/* Portfolio colors */
 :root {
   --site-bg: #1b1b1d;
   --site-nav: #242526;
@@ -15,6 +15,24 @@
   --global-text-color-light: #b4bcc6;
   --global-link-color: #25c2e6;
   --global-border-color: #34383d;
+}
+
+html:not([data-theme="dark"]) {
+  --site-bg: #fff;
+  --site-nav: #f5f7fa;
+  --site-footer: #edf2f6;
+  --portfolio-heading: #14283b;
+  --portfolio-accent: #086f91;
+  --portfolio-amber: #805100;
+  --portfolio-muted: #475569;
+  --portfolio-panel: #edf2f6;
+  --portfolio-card: #f7f9fc;
+  --portfolio-border: #d3dce6;
+  --global-bg-color: var(--site-bg);
+  --global-text-color: #263749;
+  --global-text-color-light: var(--portfolio-muted);
+  --global-link-color: var(--portfolio-accent);
+  --global-border-color: var(--portfolio-border);
 }
 
 html,
@@ -38,8 +56,27 @@ body {
   background: var(--site-nav) !important;
 }
 
+.greedy-nav .visible-links,
+.greedy-nav .visible-links li,
+.greedy-nav .hidden-links {
+  background: var(--site-nav);
+}
+
+@media (min-width: 1000px) {
+  .masthead__inner-wrap {
+    max-width: none;
+  }
+
+  .greedy-nav #theme-toggle {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+  }
+}
+
 .greedy-nav a {
-  color: #f1f5f9 !important;
+  color: var(--portfolio-heading) !important;
   font-weight: 500;
 }
 
@@ -48,16 +85,22 @@ body {
 }
 
 .greedy-nav .visible-links a::before {
-  background: var(--portfolio-accent) !important;
+  background: #39c3e6 !important;
 }
 
 .greedy-nav button {
   background: var(--site-nav) !important;
-  color: #f1f5f9 !important;
+  color: var(--portfolio-heading) !important;
 }
 
-#theme-toggle {
-  display: none !important;
+#theme-toggle a {
+  cursor: pointer;
+}
+
+.greedy-nav .navicon,
+.greedy-nav .navicon::before,
+.greedy-nav .navicon::after {
+  background: var(--portfolio-heading);
 }
 
 /* Main centered wrapper */
@@ -85,8 +128,8 @@ body {
 }
 
 .page__content strong {
-  font-weight: 600;
-  color: var(--portfolio-heading);
+  font-weight: inherit;
+  color: inherit;
 }
 
 .page__title {
@@ -98,10 +141,6 @@ body {
   margin: 0 0 1rem;
 }
 
-/* Hide duplicate H1 title on landing page */
-.page--about .page__title {
-  display: none !important;
-}
 
 .page__content h2 {
   font-size: 1.32rem;
@@ -140,12 +179,38 @@ body {
   margin: 0 0 0.45rem !important;
 }
 
-/* Two-Column Full-Viewport Split Landing Hero (kiarashmo style) */
-.landing-split {
-  min-height: calc(100vh - 210px);
+body:has(.landing-split) {
+  min-height: 100svh;
+}
+#main:has(.landing-split) {
+  display: flex;
+  align-items: center;
+  max-width: 1440px;
+  padding: 2rem 5vw;
+}
+.page--about:has(.landing-split) {
+  max-width: 1310px !important;
+}
+.landing-split__photo {
+  width: 100%;
+}
+.landing-actions .btn {
+  min-width: 10em;
+  font-size: 1.05rem;
+  padding: .8em 1.2em;
+}
+.landing-social a {
   display: grid;
-  grid-template-columns: 330px minmax(0, 1fr);
-  gap: 3.5rem;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.landing-split {
+
+  display: grid;
+  grid-template-columns: 42% minmax(0, 1fr);
+  gap: 6%;
   align-items: center;
   justify-items: center;
   padding: 1rem 0;
@@ -158,14 +223,15 @@ body {
 
 .landing-avatar {
   display: block;
-  width: 320px !important;
-  height: 320px !important;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
   max-width: 100%;
   border-radius: 50% !important;
   object-fit: cover;
   object-position: center 26%;
-  border: 3px solid #2e3238;
-  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+  border: 1px solid var(--portfolio-border);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.2);
 }
 
 .landing-split__copy {
@@ -174,17 +240,17 @@ body {
 }
 
 .landing-split__copy h1 {
-  font-size: clamp(2.15rem, 4.2vw, 3rem);
-  font-weight: 800;
+  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-weight: 700;
   letter-spacing: -0.025em;
   margin: 0 0 0.7rem;
   color: var(--portfolio-accent);
   line-height: 1.12;
 }
 
-.landing-subtitle {
-  font-size: 1.08rem;
-  color: #e2e8f0;
+.page__content .landing-subtitle {
+  font-size: 1.15rem;
+  color: var(--global-text-color);
   margin: 0 0 1.85rem !important;
   line-height: 1.5;
 }
@@ -202,7 +268,7 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--portfolio-accent) !important;
+  background: #39c3e6 !important;
   color: #0b1120 !important;
   border: none !important;
   font-size: 0.92rem;
@@ -217,7 +283,7 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--portfolio-amber) !important;
+  background: #ffc34b !important;
   color: #0b1120 !important;
   border: none !important;
   font-size: 0.92rem;
@@ -243,7 +309,7 @@ body {
 }
 
 .landing-social a {
-  color: #f8fafc !important;
+  color: var(--portfolio-heading) !important;
   text-decoration: none !important;
   opacity: 0.9;
   transition: color 0.14s ease, transform 0.14s ease, opacity 0.14s ease;
@@ -327,8 +393,8 @@ body {
 .skill-pill {
   font-size: 0.78rem;
   font-weight: 500;
-  background: #1b1b1d;
-  color: #e2e8f0;
+  background: var(--site-bg);
+  color: var(--global-text-color);
   border: 1px solid var(--portfolio-border);
   border-radius: 999px;
   padding: 0.22rem 0.68rem;
@@ -390,7 +456,7 @@ body {
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--portfolio-amber);
-  background: #1b1b1d;
+  background: var(--site-bg);
   border: 1px solid var(--portfolio-border);
   border-radius: 999px;
   padding: 0.2rem 0.7rem;
@@ -468,8 +534,8 @@ body {
 .project-tags li {
   font-size: 0.72rem;
   font-weight: 500;
-  background: #1b1b1d;
-  color: #cbd5e1;
+  background: var(--site-bg);
+  color: var(--global-text-color);
   border: 1px solid var(--portfolio-border);
   border-radius: 999px;
   padding: 0.18rem 0.62rem;
@@ -553,16 +619,26 @@ body {
     grid-template-columns: 1fr;
     gap: 1.75rem;
     min-height: auto;
-    padding: 2rem 0;
+    padding: 0;
   }
   .landing-avatar {
-    width: 210px !important;
-    height: 210px !important;
+    width: min(56vw, 260px);
   }
   .skills-grid-3,
   .project-grid,
   .cv-grid-2,
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 490px) {
+  .landing-actions .btn {
+    min-width: 0;
+    font-size: .96rem;
+    padding: .8em 1em;
+  }
+  .landing-split__copy h1 {
+    font-size: 1.8rem;
   }
 }
