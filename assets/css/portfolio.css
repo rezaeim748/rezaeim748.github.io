@@ -46,10 +46,42 @@ body {
   flex-direction: column;
 }
 
-/* Clean dark top navbar */
+/* Site navigation */
 .masthead {
   background: var(--site-nav) !important;
-  border-bottom: 1px solid var(--portfolio-border) !important;
+  border-bottom: 0;
+}
+
+.masthead::after {
+  background: transparent;
+}
+
+.masthead__inner-wrap {
+  padding: 0.45rem 1rem;
+}
+
+.masthead__menu-item--lg {
+  padding-right: 0.65rem;
+}
+
+.greedy-nav .masthead__menu-item--lg a {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 700;
+}
+
+.site-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 1.85rem;
+  height: 1.85rem;
+  background: var(--portfolio-accent);
+  color: var(--site-nav);
+  border-radius: 0.45rem;
+  letter-spacing: -0.06em;
+  font-size: 0.88rem;
+  line-height: 1;
 }
 
 .greedy-nav {
@@ -77,15 +109,24 @@ body {
 
 .greedy-nav a {
   color: var(--portfolio-heading) !important;
-  font-weight: 500;
+  font-weight: 600;
 }
 
+.greedy-nav .visible-links a {
+  margin-inline: 0.72rem;
+}
+
+.greedy-nav .masthead__menu-item.selected a {
+  border-bottom: 0;
+}
+
+.greedy-nav .selected:not(.masthead__menu-item--lg) a,
 .greedy-nav a:hover {
   color: var(--portfolio-accent) !important;
 }
 
 .greedy-nav .visible-links a::before {
-  background: #39c3e6 !important;
+  display: none;
 }
 
 .greedy-nav button {
@@ -93,8 +134,35 @@ body {
   color: var(--portfolio-heading) !important;
 }
 
-#theme-toggle a {
+.greedy-nav .visible-links #theme-toggle a {
+  align-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin: 0;
+  font-size: 1.2rem;
+  border-radius: 50%;
   cursor: pointer;
+}
+
+.greedy-nav a:focus-visible,
+.greedy-nav button:focus-visible {
+  outline: 2px solid var(--portfolio-accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 380px) {
+  .masthead__inner-wrap {
+    padding-inline: 0.65rem;
+  }
+
+  .masthead__menu-item--lg {
+    padding-right: 0;
+  }
+
+  .greedy-nav .masthead__menu-item--lg a {
+    font-size: 0.92rem;
+    gap: 0.35rem;
+  }
 }
 
 .greedy-nav .navicon,
@@ -318,7 +386,7 @@ body:has(.landing-split) :is(.masthead, #main, .page, .page__footer) {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #39c3e6 !important;
+  display: none;
   color: #0b1120 !important;
   border: none !important;
   font-size: 0.92rem;
@@ -685,6 +753,25 @@ body:has(.landing-split) :is(.masthead, #main, .page, .page__footer) {
   .cv-grid-2,
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 490px) and (max-height: 680px) {
+  .landing-split {
+    gap: 1.5dvh;
+  }
+
+  .page__content .landing-subtitle {
+    font-size: 1rem;
+    margin-bottom: 2dvh !important;
+  }
+
+  .landing-actions {
+    margin-bottom: 2dvh;
+  }
+
+  .page__footer footer {
+    padding-block: 0.7rem !important;
   }
 }
 
