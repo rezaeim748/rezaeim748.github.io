@@ -223,7 +223,7 @@ body:has(.landing-split) {
 
 .landing-avatar {
   display: block;
-  width: 100%;
+  width: 85%;
   height: auto;
   aspect-ratio: 1;
   max-width: 100%;
