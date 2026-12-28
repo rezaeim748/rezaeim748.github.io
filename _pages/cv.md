@@ -14,7 +14,7 @@ redirect_from:
 ### ScaDS.AI Living Lab - Dresden, Germany
 #### Research Intern
 
-<p class="experience-date"> - October 2026-present  </p>
+<p class="experience-date">October 2026–present</p>
 Supervisor: Dr. Siavash Ghiasvand
 
 - Evaluating visual odometry and SLAM approaches for camera-based indoor drone localization and mapping using recorded and simulated sequences.
@@ -23,20 +23,20 @@ Supervisor: Dr. Siavash Ghiasvand
 ### Amirkabir University of Technology - Tehran, Iran
 #### Machine Learning Intern - Data Science Research Group
 
-<p class="experience-date"> - February 2024-May 2025</p>
+<p class="experience-date">February 2024–May 2025</p>
 
 Compared GNN architectures with and without learnable weights and built PyTorch Geometric/GraphGym training and evaluation pipelines.
 
 #### Teaching Assistant
 
-<p class="experience-date"> - February 2023-July 2024</p>
+<p class="experience-date">February 2023–July 2024</p>
 
-Supported teaching in Software Engineering, Robotics, Computational Intelligence, and AI, including assignment development in Robotics and AI.
+Supported teaching in Software Engineering, Robotics, Computational Intelligence, and AI, including assignment development in Robotics and AI. [Courses & teaching details]({{ '/teaching/' | relative_url }}).
 
 ### Snappfood - Tehran, Iran
 #### Strategy Data Analyst
 
-<p class="experience-date"> - April 2024-February 2025</p>
+<p class="experience-date">April 2024–February 2025</p>
 
 Prepared and checked order, promotion, and financial datasets; used SQL and Python to analyse ordering patterns and reported campaign findings in Excel.
 
