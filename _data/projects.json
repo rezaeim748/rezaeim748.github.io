@@ -1,5 +1,21 @@
 [
   {
+    "id": "documind-rag",
+    "title": "DocuMind - Full-Stack Hybrid RAG Assistant",
+    "summary": "FastAPI and React/TypeScript document Q&A app with hybrid BM25/TF-IDF RRF retrieval, clickable grounded citations (Gemini/Ollama/extractive), an automated RAG evaluation harness, pytest, Docker Compose, and CI.",
+    "category": "Generative AI & full-stack",
+    "tags": [
+      "FastAPI",
+      "React / TypeScript",
+      "Hybrid RAG",
+      "Docker"
+    ],
+    "context": "Dec. 2026",
+    "body": "## Overview\n\nDocuMind is a full-stack Retrieval-Augmented Generation (RAG) web application for querying uploaded PDF, Markdown, and text documents with inline citations. It combines Okapi BM25 and sublinear TF-IDF cosine similarity via Reciprocal Rank Fusion (RRF), persists documents and query logs in SQLite, and includes an automated evaluation harness measuring Recall@k, MRR, citation grounding rate, and latency.\n\n## Engineering & Scope\n\nThe backend supports Google Gemini, Groq, OpenAI, and local Ollama, falling back gracefully to a deterministic offline extractive mode with zero hallucinations when no LLM key or local runtime is present. Verified with pytest API tests, strict TypeScript typechecking, Docker Compose, and GitHub Actions CI.",
+    "url": "https://github.com/rezaeim748/documind-rag",
+    "featured": true
+  },
+  {
     "id": "living-lab-slam",
     "title": "Indoor Drone Localization & Mapping",
     "summary": "Visual SLAM benchmarking on recorded and simulated sequences at the ScaDS.AI Living Lab.",
