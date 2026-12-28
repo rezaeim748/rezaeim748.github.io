@@ -234,6 +234,48 @@ body:has(.landing-split) {
   box-shadow: 0 14px 40px rgba(0, 0, 0, 0.2);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes landing-enter {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .landing-avatar,
+  .landing-split__copy h1,
+  .landing-subtitle,
+  .landing-actions,
+  .landing-social {
+    animation: landing-enter 420ms ease-out backwards;
+  }
+
+  .landing-split__copy h1 {
+    animation-delay: 120ms;
+  }
+
+  .landing-subtitle {
+    animation-delay: 240ms;
+  }
+
+  .landing-actions {
+    animation-delay: 360ms;
+  }
+
+  .landing-social {
+    animation-delay: 480ms;
+  }
+
+  .landing-actions:focus-within,
+  .landing-social:focus-within {
+    animation: none;
+  }
+}
+
 .landing-split__copy {
   text-align: center;
   max-width: 540px;
