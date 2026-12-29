@@ -1,5 +1,15 @@
 [
   {
+    "id": "predictive-maintenance-mlops",
+    "title": "Predictive Maintenance MLOps — NASA C-MAPSS RUL",
+    "summary": "MLflow-tracked Remaining Useful Life forecasting on real NASA turbofan telemetry comparing Ridge, HistGradientBoosting (17.11 RMSE), and PyTorch 1D-CNN (573.9 NASA score).",
+    "category": "Time series & MLOps",
+    "tags": ["MLflow", "PyTorch 1D-CNN", "Scikit-Learn", "FastAPI"],
+    "context": "Nov. 2026",
+    "url": "https://github.com/rezaeim748/predictive-maintenance-MLOps",
+    "featured": true
+  },
+  {
     "id": "inspect-cv",
     "title": "InspectCV — Industrial Visual Defect Inspection",
     "summary": "PyTorch-to-ONNX Runtime defect classification and localization service achieving 96.27% accuracy on real Magnetic Tile data at 1.89 ms CPU latency.",
