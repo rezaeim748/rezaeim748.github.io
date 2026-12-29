@@ -1,25 +1,33 @@
 ---
 title: "Indoor Drone Localization & Mapping"
 permalink: /portfolio/living-lab-slam/
-excerpt: "Visual SLAM benchmarking on recorded and simulated sequences at the ScaDS.AI Living Lab."
+excerpt: "Monocular visual SLAM evaluation and diagnostic benchmarking on recorded and simulated indoor sequences at the ScaDS.AI Living Lab."
 layout: single
-author_profile: true
+author_profile: false
 share: false
-order: 1
+order: 5
 ---
 
-<p class="project-context">Current research - ScaDS.AI Living Lab</p>
+<p class="project-context">Oct. 2026 – Present &middot; ScaDS.AI Living Lab, TU Dresden</p>
 
-## Research focus
+<div class="skill-pills" style="margin-bottom: 1.2rem;">
+  <span class="skill-pill">Visual SLAM</span>
+  <span class="skill-pill">ORB-SLAM3</span>
+  <span class="skill-pill">Python</span>
+  <span class="skill-pill">Trajectory Evaluation</span>
+</div>
 
-I am investigating camera-based indoor localization and mapping under the supervision of Dr. Siavash Ghiasvand. The work includes evaluating visual odometry and SLAM approaches, including ORB-SLAM3, and comparing trajectory accuracy, drift, coverage, and runtime.
+Research internship supervised by Dr. Siavash Ghiasvand investigating camera-based indoor localization and mapping for autonomous drones.
 
-## Approach
+<div class="cv-card" style="margin: 1.25rem 0;">
+  <h3 class="cv-card__role" style="margin-bottom: 0.6rem;">Key Highlights</h3>
+  <ul style="margin: 0; padding-left: 1.2rem;">
+    <li><strong>SLAM Evaluation:</strong> Benchmarks monocular visual odometry and SLAM pipelines (including ORB-SLAM3) across trajectory accuracy, drift, tracking coverage, and runtime.</li>
+    <li><strong>Failure Diagnostics:</strong> Analyzes sensitivity to indoor scene texture, fast camera motion, and loop closure on recorded and simulated sequences.</li>
+    <li><strong>Scope:</strong> Evaluates existing SLAM implementations on recorded and simulated inputs rather than a deployed flight system; private lab artifacts are not published here.</li>
+  </ul>
+</div>
 
-The project uses recorded benchmark sequences and controlled simulated scenes to examine tracking reliability. Experiments explore scene texture, camera motion, and loop closure, with attention to the limits of each comparison.
-
-## Scope
-
-The work builds on existing SLAM implementations. I do not claim authorship of those algorithms. Current results concern recorded and simulated inputs, not a deployed drone system. Private project files and unpublished benchmark artifacts are not included on this website.
-
-[Back to all projects]({{ "/portfolio/" | relative_url }})
+<div class="landing-actions" style="justify-content: flex-start; margin-top: 1.25rem;">
+  <a class="btn btn--primary" href="{{ '/portfolio/' | relative_url }}">&larr; All Projects</a>
+</div>

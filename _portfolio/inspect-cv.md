@@ -1,30 +1,36 @@
 ---
-title: "InspectCV - Industrial Visual Defect Inspection & ONNX Service"
+title: "InspectCV — Industrial Visual Defect Inspection"
 permalink: /portfolio/inspect-cv/
-excerpt: "PyTorch-to-ONNX Runtime industrial defect classification and spatial localization service with FastAPI, React/TypeScript dashboard, SQLite drift monitoring, Docker Compose, and CI."
+excerpt: "PyTorch-to-ONNX Runtime defect classification and localization service with FastAPI, React/TypeScript, and drift monitoring."
 layout: single
 author_profile: false
 share: false
-order: 2
+order: 1
 ---
 
-<p class="project-context">Dec. 2026</p>
+<p class="project-context">Dec. 2026 &middot; Computer Vision &amp; MLOps</p>
 
-## Overview
+<div class="skill-pills" style="margin-bottom: 1.2rem;">
+  <span class="skill-pill">PyTorch</span>
+  <span class="skill-pill">ONNX Runtime</span>
+  <span class="skill-pill">FastAPI</span>
+  <span class="skill-pill">React / TypeScript</span>
+  <span class="skill-pill">SQLite</span>
+  <span class="skill-pill">Docker &amp; CI</span>
+</div>
 
-InspectCV is an end-to-end industrial visual defect inspection service that trains multi-task defect classification and spatial localization models in PyTorch, exports them to ONNX Runtime (FP32 and INT8), benchmarks CPU inference latency, and serves real-time defect verdicts with spatial heatmap overlays through a FastAPI API and React + TypeScript dashboard.
+End-to-end industrial optical inspection service that classifies surface defects and generates spatial localization heatmaps in real time, served via a FastAPI API and React inspection dashboard.
 
-## Real Industrial Benchmark & Ablation
+<div class="cv-card" style="margin: 1.25rem 0;">
+  <h3 class="cv-card__role" style="margin-bottom: 0.6rem;">Key Highlights</h3>
+  <ul style="margin: 0; padding-left: 1.2rem;">
+    <li><strong>Real Industrial Benchmark:</strong> Fine-tuned MobileNetV3-Small achieved <strong>96.27%</strong> 6-class accuracy, <strong>97.01%</strong> PASS/DEFECT accuracy, and <strong>78.76%</strong> defect mask IoU on the untouched held-out split of the Magnetic Tile dataset (vs. 77.99% scratch CNN ablation).</li>
+    <li><strong>Edge Optimization:</strong> ONNX Runtime FP32 runs at <strong>1.89 ms</strong> on CPU (<strong>528 FPS</strong>, 7.2&times; faster than PyTorch eager) with zero accuracy drop, alongside selective INT8 quantization.</li>
+    <li><strong>Production Tooling:</strong> Live dataset/runtime switcher, SQLite confidence-drift monitoring, <code>pytest</code> integration tests, Docker Compose, and GitHub Actions CI.</li>
+  </ul>
+</div>
 
-On the untouched 20% held-out test split (268 real industrial camera images across 6 classes: `ok`, `blowhole`, `break`, `crack`, `fray`, `uneven`) of the public **Magnetic Tile Surface Defect Dataset** (*Huang et al., IEEE CASE 2018*):
-
-- **Fine-tuned MobileNetV3-Small (`224×224`, 1.09M params):** **96.27%** 6-class accuracy (`0.9095` macro F1), **97.01%** binary PASS/DEFECT accuracy, and **78.76%** spatial defect mask IoU, running at **1.89 ms** mean CPU latency (**528 FPS**, **7.2×** faster than PyTorch eager) via ONNX Runtime FP32 with zero accuracy drop.
-- **Scratch DefectNet ablation (`128×128`, 127k params):** **77.99%** 6-class accuracy (`80.97%` PASS/DEFECT) at **0.35 ms** (2,886 FPS) on CPU, alongside a deterministic 4-class synthetic wafer benchmark (`99.69%` accuracy, `83.58%` mask IoU) for offline CI testing.
-
-## Engineering & Operations
-
-The service logs every inspection to SQLite with rolling confidence-drift monitoring, supports live dataset and runtime switching (`ONNX FP32`, `ONNX INT8`, `PyTorch FP32`), and includes `pytest` API integration tests, strict TypeScript checking, Docker Compose, and GitHub Actions CI.
-
-[View project on GitHub](https://github.com/rezaeim748/defect-inspection-CV){: .btn .btn--primary}
-
-[Back to all projects]({{ "/portfolio/" | relative_url }})
+<div class="landing-actions" style="justify-content: flex-start; margin-top: 1.25rem;">
+  <a class="btn btn--cyan" href="https://github.com/rezaeim748/defect-inspection-CV">View on GitHub</a>
+  <a class="btn btn--primary" href="{{ '/portfolio/' | relative_url }}">&larr; All Projects</a>
+</div>

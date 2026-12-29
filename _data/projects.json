@@ -1,107 +1,101 @@
 [
   {
-    "id": "documind-rag",
-    "title": "DocuMind - Full-Stack Hybrid RAG Assistant",
-    "summary": "FastAPI and React/TypeScript document Q&A app with hybrid BM25/TF-IDF RRF retrieval, clickable grounded citations (Gemini/Ollama/extractive), an automated RAG evaluation harness, pytest, Docker Compose, and CI.",
-    "category": "Generative AI & full-stack",
-    "tags": [
-      "FastAPI",
-      "React / TypeScript",
-      "Hybrid RAG",
-      "Docker"
-    ],
+    "id": "inspect-cv",
+    "title": "InspectCV — Industrial Visual Defect Inspection",
+    "summary": "PyTorch-to-ONNX Runtime defect classification and localization service achieving 96.27% accuracy on real Magnetic Tile data at 1.89 ms CPU latency.",
+    "category": "Computer vision & MLOps",
+    "tags": ["PyTorch", "ONNX Runtime", "FastAPI", "React / TS"],
     "context": "Dec. 2026",
-    "body": "## Overview\n\nDocuMind is a full-stack Retrieval-Augmented Generation (RAG) web application for querying uploaded PDF, Markdown, and text documents with inline citations. It combines Okapi BM25 and sublinear TF-IDF cosine similarity via Reciprocal Rank Fusion (RRF), persists documents and query logs in SQLite, and includes an automated evaluation harness measuring Recall@k, MRR, citation grounding rate, and latency.\n\n## Engineering & Scope\n\nThe backend supports Google Gemini, Groq, OpenAI, and local Ollama, falling back gracefully to a deterministic offline extractive mode with zero hallucinations when no LLM key or local runtime is present. Verified with pytest API tests, strict TypeScript typechecking, Docker Compose, and GitHub Actions CI.",
-    "url": "https://github.com/rezaeim748/documind-rag",
+    "url": "https://github.com/rezaeim748/defect-inspection-CV",
+    "featured": true
+  },
+  {
+    "id": "documind-rag",
+    "title": "DocuMind — Full-Stack Hybrid RAG Assistant",
+    "summary": "Document Q&A app with hybrid BM25/TF-IDF RRF retrieval, clickable grounded citations, multi-provider LLM support, and an automated evaluation harness.",
+    "category": "Generative AI & full-stack",
+    "tags": ["FastAPI", "React / TS", "Hybrid RAG", "Docker"],
+    "context": "Dec. 2026",
+    "url": "https://github.com/rezaeim748/documind-RAG",
+    "featured": true
+  },
+  {
+    "id": "navlab-ros2",
+    "title": "NavLab-ROS2 — LiDAR & EKF Navigation Sandbox",
+    "summary": "Dockerized ROS 2 (C++17 & Python) 2D navigation stack with LiDAR obstacle avoidance, Mahalanobis-gated EKF cutting drift 95.6%–98.0%, and HTML5 replay.",
+    "category": "Robotics & ROS 2",
+    "tags": ["ROS 2", "C++17", "Python", "EKF / LiDAR"],
+    "context": "Dec. 2026",
+    "url": "https://github.com/rezaeim748/lidar-ekf-navigation-ROS2",
+    "featured": true
+  },
+  {
+    "id": "datapulse-etl",
+    "title": "DataPulse-ETL — Data Quality & SPC Pipeline",
+    "summary": "Idempotent Bronze–Silver–Gold DuckDB SQL ETL pipeline with Pydantic quarantine, rolling window-function SPC alerting, and a FastAPI dashboard.",
+    "category": "Data engineering & SQL",
+    "tags": ["DuckDB SQL", "Python", "Pydantic", "FastAPI"],
+    "context": "Dec. 2026",
+    "url": "https://github.com/rezaeim748/data-quality-anomaly-ETL",
     "featured": true
   },
   {
     "id": "living-lab-slam",
     "title": "Indoor Drone Localization & Mapping",
-    "summary": "Visual SLAM benchmarking on recorded and simulated sequences at the ScaDS.AI Living Lab.",
+    "summary": "Monocular visual SLAM evaluation and diagnostic benchmarking on recorded and simulated indoor sequences at the ScaDS.AI Living Lab.",
     "category": "Robotics & vision",
-    "tags": [
-      "SLAM",
-      "Evaluation",
-      "Python"
-    ],
-    "context": "Current research - ScaDS.AI Living Lab",
-    "body": "## Research focus\n\nI am investigating camera-based indoor localization and mapping under the supervision of Dr. Siavash Ghiasvand. The work includes evaluating visual odometry and SLAM approaches, including ORB-SLAM3, and comparing trajectory accuracy, drift, coverage, and runtime.\n\n## Approach\n\nThe project uses recorded benchmark sequences and controlled simulated scenes to examine tracking reliability. Experiments explore scene texture, camera motion, and loop closure, with attention to the limits of each comparison.\n\n## Scope\n\nThe work builds on existing SLAM implementations. I do not claim authorship of those algorithms. Current results concern recorded and simulated inputs, not a deployed drone system. Private project files and unpublished benchmark artifacts are not included on this website.\n",
+    "tags": ["Visual SLAM", "ORB-SLAM3", "Python"],
+    "context": "Current research — ScaDS.AI Living Lab",
     "url": null,
     "featured": true
   },
   {
-    "id": "gnn-research",
-    "title": "GNN Weight Matrix Comparison",
-    "summary": "Compared GCN, GAT, and LightGCN on node classification and link prediction using Cora, Amazon Photo, PubMed, and CiteSeer.",
-    "category": "Graph machine learning",
-    "tags": [
-      "PyTorch Geometric",
-      "GraphGym",
-      "GNNs"
-    ],
-    "context": "May. 2025",
-    "body": "## Overview\n\nThe work formed part of my bachelor research at Amirkabir University of Technology. I compared architectures with and without learnable weights and built training and evaluation pipelines. The comparison considers predictive performance alongside model complexity; results depend on the dataset and task.",
-    "url": "https://github.com/rezaeim748/GNN-Weight-Matrix-Effect",
-    "featured": false
-  },
-  {
-    "id": "distilbert-ner",
-    "title": "DistilBERT Named Entity Recognition",
-    "summary": "Trained and evaluated a token-classification head on frozen DistilBERT for CoNLL-2003 NER, implementing subword label alignment, a custom PyTorch training loop, and Hugging Face Trainer workflows.",
-    "category": "Natural language processing",
-    "tags": [
-      "PyTorch",
-      "Transformers",
-      "NER"
-    ],
-    "context": "Sep. 2026",
-    "body": "## Overview\n\nCoNLL-2003 provides labels at word level, while DistilBERT tokenizes into subwords. I implemented label alignment and training/evaluation workflows. The pretrained backbone remains frozen while a token-classification head is trained. Token accuracy is not the same as entity-level F1; metric scope matters when interpreting results.",
-    "url": "https://github.com/rezaeim748/DistilBERT-for-NER",
-    "featured": false
-  },
-  {
     "id": "unet",
     "title": "Medical Image Segmentation (U-Net)",
-    "summary": "Implemented preprocessing and trained a PyTorch U-Net for ultrasound segmentation, achieving a 91.68% mean validation Dice score.",
+    "summary": "Ultrasound image preprocessing and PyTorch U-Net segmentation pipeline achieving a 91.68% mean validation Dice score.",
     "category": "Computer vision",
-    "tags": [
-      "PyTorch",
-      "U-Net",
-      "Segmentation"
-    ],
+    "tags": ["PyTorch", "U-Net", "Segmentation"],
     "context": "Jan. 2026",
-    "body": "## Overview\n\nThis project uses ultrasound images to explore preprocessing, segmentation training, and evaluation. The documented result is a 91.68% mean validation Dice score. It is a validation result, not a claim of clinical performance or clinical deployment.",
     "url": "https://github.com/rezaeim748/image-segmentation-unet",
     "featured": true
   },
   {
+    "id": "distilbert-ner",
+    "title": "DistilBERT Named Entity Recognition",
+    "summary": "Token-classification head on frozen DistilBERT for CoNLL-2003 NER with subword label alignment and PyTorch / Hugging Face workflows.",
+    "category": "Natural language processing",
+    "tags": ["PyTorch", "Transformers", "NER"],
+    "context": "Sep. 2026",
+    "url": "https://github.com/rezaeim748/DistilBERT-for-NER",
+    "featured": false
+  },
+  {
+    "id": "gnn-research",
+    "title": "GNN Weight Matrix Comparison",
+    "summary": "Systematic comparison of GCN, GAT, and LightGCN with and without learnable weights on node classification and link prediction.",
+    "category": "Graph machine learning",
+    "tags": ["PyTorch Geometric", "GraphGym", "GNNs"],
+    "context": "May 2025",
+    "url": "https://github.com/rezaeim748/GNN-Weight-Matrix-Effect",
+    "featured": false
+  },
+  {
     "id": "petclinic",
-    "title": "Spring PetClinic - Development & Quality Analysis",
-    "summary": "Contributed Spring Boot contract-management features and database-backed MVC components; assessed code coverage, maintainability, and architectural dependencies with SonarQube and jQAssistant.",
+    "title": "Spring PetClinic — Development & Quality Analysis",
+    "summary": "Contributed Spring Boot contract-management MVC features and evaluated maintainability and dependencies with SonarQube and jQAssistant.",
     "category": "Software engineering",
-    "tags": [
-      "Java",
-      "Spring Boot",
-      "Software quality"
-    ],
-    "context": "May. 2026",
-    "body": "## Overview\n\nThis was a team project extending the existing Spring PetClinic application. My contributions concern contract-management features and database-backed MVC components. I also worked with SonarQube and jQAssistant to examine code quality and architectural dependencies. I did not create the upstream PetClinic framework.",
+    "tags": ["Java", "Spring Boot", "SonarQube"],
+    "context": "May 2026",
     "url": "https://github.com/rezaeim748/Spring-PetClinic/tree/main/source/spring-petclinic-mod",
-    "featured": true
+    "featured": false
   },
   {
     "id": "visualization",
     "title": "Interactive Multivariate & Network Visualization",
-    "summary": "Developed coordinated D3.js views combining parallel coordinates, scatterplot matrices, and network graphs for interactive exploration of multidimensional data.",
+    "summary": "Coordinated D3.js views linking parallel coordinates, scatterplot matrices, and network graphs for interactive data exploration.",
     "category": "Interactive visualization",
-    "tags": [
-      "JavaScript",
-      "D3.js",
-      "Interaction"
-    ],
+    "tags": ["JavaScript", "D3.js", "Visualization"],
     "context": "Jul. 2026",
-    "body": "## Overview\n\nThe interface coordinates parallel coordinates, scatterplot matrices, and network views so that multidimensional data can be explored from different perspectives. The work focuses on interaction and communicating information, rather than a static chart.",
     "url": "https://github.com/rezaeim748/Interactive-Information-Visualization-course/tree/main/Exercise/Assignment_3",
     "featured": false
   }
