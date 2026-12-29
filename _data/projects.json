@@ -1,5 +1,45 @@
 [
   {
+    "id": "tool-use-agent-mcp",
+    "title": "OpsAgent MCP — Tool-Calling Incident Agent",
+    "summary": "Multi-step incident-investigation agent over Model Context Protocol (JSON-RPC 2.0) with read-only SQL guardrails, Trace UI, and 8/8 (100%) eval pass rate.",
+    "category": "Agentic AI & MCP",
+    "tags": ["MCP", "AI Agents", "FastAPI", "SQL Guardrails"],
+    "context": "Oct. 2026",
+    "url": "https://github.com/rezaeim748/incident-agent-guardrails-MCP",
+    "featured": true
+  },
+  {
+    "id": "pointcloud-3d-perception",
+    "title": "3D Point-Cloud Perception & ICP Registration",
+    "summary": "3D LiDAR voxel downsampling, RANSAC ground segmentation, KDTree obstacle clustering, and SVD ICP (0.001 m / 0.01° error) with an interactive 3D viewer.",
+    "category": "3D perception & robotics",
+    "tags": ["3D LiDAR", "ICP", "RANSAC", "NumPy / SciPy"],
+    "context": "Sep. 2026",
+    "url": "https://github.com/rezaeim748/pointcloud-clustering-ICP",
+    "featured": true
+  },
+  {
+    "id": "yolo-object-tracking-onnx",
+    "title": "YOLO ONNX + SORT Multi-Object Tracking",
+    "summary": "YOLOv8 ONNX decoder + vectorized NMS, 7-state Kalman/Hungarian SORT tracker, and unique-ID zone counter achieving 95.78% MOTA at 1,023.5 FPS on CPU.",
+    "category": "Real-time computer vision",
+    "tags": ["ONNX", "YOLO", "Kalman SORT", "Tracking"],
+    "context": "Aug. 2026",
+    "url": "https://github.com/rezaeim748/yolo-sort-tracking-ONNX",
+    "featured": true
+  },
+  {
+    "id": "mlops-k8s-observability",
+    "title": "Cloud-Native ML Observability & Kubernetes",
+    "summary": "FastAPI ML service with Prometheus /metrics drift gauges, Kubernetes HPA manifests, Helm chart, Terraform IaC, Grafana JSON, and load-test benchmarks.",
+    "category": "Cloud MLOps & Kubernetes",
+    "tags": ["Kubernetes", "Helm / Terraform", "Prometheus", "Grafana"],
+    "context": "Jul. 2026",
+    "url": "https://github.com/rezaeim748/cloud-mlops-prometheus-K8s",
+    "featured": true
+  },
+  {
     "id": "predictive-maintenance-mlops",
     "title": "Predictive Maintenance MLOps — NASA C-MAPSS RUL",
     "summary": "MLflow-tracked Remaining Useful Life forecasting on real NASA turbofan telemetry comparing Ridge, HistGradientBoosting (17.11 RMSE), and PyTorch 1D-CNN (573.9 NASA score).",
