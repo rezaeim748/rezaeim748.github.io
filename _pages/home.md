@@ -13,7 +13,7 @@ description: "M.Sc. Computer Science student at TU Dresden — Machine Learning,
   </div>
   <div class="landing-split__copy">
     <h1>Hi, I'm Mohammadreza!</h1>
-    <p class="landing-subtitle">Computer Science master&#39;s student at TU Dresden<br>Research Intern at the ScaDS.AI Living Lab</p>
+    <p class="landing-subtitle">ML &amp; Computer Vision Researcher, AI Developer</p>
     <div class="landing-actions">
       <a class="btn btn--cyan" href="{{ '/portfolio/' | relative_url }}">View projects</a>
       <a class="btn btn--amber" href="{{ '/about/' | relative_url }}">About me</a>
